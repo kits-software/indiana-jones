@@ -456,6 +456,11 @@ def feature_summary(
         "featureId": feature["id"],
         "name": properties["name"],
         "featureRole": properties["featureRole"],
+        **{
+            key: properties[key]
+            for key in ("sensitivity", "spatialRestriction")
+            if key in properties
+        },
         "geometryType": feature["geometry"]["type"],
         "geometry": feature["geometry"],
         "locationClass": properties.get("locationClass"),

@@ -1,6 +1,61 @@
 # Indiana Jones plugin icon
 
-The active icon is a close pixel-touched portrait of an original fictional
+[The Astra companion](astra-companion-white.png) wears a dark brown felt
+hat above a white face. A gold star sits in one clear lens. The plugin
+and README use this transparent 512 × 512 icon. The paper remains unbranded.
+
+Generated with the built-in image tool on 12 December 2026 from the
+orange study. Checked on white and dark backgrounds
+at 32 and 64 pixels.
+
+<details>
+<summary>White companion colour revision prompt</summary>
+
+Use case: precise-object-edit. Image 1 is the exact icon to recolor. Color correction ONLY, preserve this much-loved character as closely as possible, its silhouette, original square transparent framing, scale and pose, eyes, tiny friendly curved smile, proportions, the oversize glasses, single star glint, both small feet, fine soft velour nap and lovely sculpted felt textures.
+Change the entire orange body, face including what shows THROUGH the clear eyeglass lenses, and both little feet to clean luminous SNOW WHITE. A soft white mochi companion in a distinctly DARK BROWN hat. Keep whites neutral (near #FCFCFA), delicate dove-grey and light taupe falloff near the bottom and outer edges for volume and strong definition on light backgrounds. No cream yellow or apricot cast. Tint the shadow immediately under the brim gently neutral. Recolor the whole hat crown and brim from orange to a rich subdued walnut chocolate BROWN (around #633C29 in midtones; dark roast in the shadows, milk chocolate highlights). The narrow ribbon is even darker black-coffee brown, visibly distinct. No copper, orange, red or ginger tones. Retain the warm dark espresso eyeglass frames, with crisp almost-black pupils and smile. The one four-point glint at upper right of viewer-right lens must read as a small rich honey-gold star against the now white face; the star is the only gold accent. Keep actual lenses transparent. No new props or details, no text, no sticker outline, no floor, no shadow outside mascot. Keep all of hat and feet with a little breathing room on all sides. Output the same one square icon isolated on genuine transparent alpha, no background.
+
+</details>
+
+## Orange study
+
+The orange study keeps the explorer’s hat, round
+glasses and single reflected star. Clear lenses leave both eyes visible.
+
+
+Generated with the built-in image tool on 12 December 2026 using the
+explorer portrait as a reference. Checked at 32 and
+64 pixels on light and dark backgrounds.
+
+<details>
+<summary>Companion generation prompt</summary>
+
+Use case: style-transfer / logo-brand
+Asset: one new square app icon on TRUE transparent background. Image 1 is the current serious human explorer; it is a reference for just THREE identifying cues: his pinched chestnut fedora, round spectacles and the one little Astra four-point star in the lens. Completely reimagine the subject as an original, exceptionally simple and lovable little software companion, in the friendly tactile visual language of OpenAI Dots. Not a human or an illustrated man anymore. An approachable, iconic, soft rounded apricot-orange pebble, like a small warm dumpling with personality wearing an oversized brown field hat and perfectly round dark chocolate eyeglasses. Single clean, slightly squashed blob silhouette, plump and unassuming, two tiny rounded feet tucked right under the shape, no torso, no separate head. A tiny off-centre tilt of his hat, as though he just looked up with curiosity. Full shape facing us. Two dark little upright oval eyes, spaced apart, visible through CLEAR lenses, and an understated little curved smile just below the bridge. Distinct miniature pale-gold four-point north star glint in the upper outer area of ONLY the viewer-right lens, away from the pupil. Keep both eyes clear and equally expressive. The star is a tiny personal signature, not an eyepatch. Rich cognac felt hat with a well-sculpted front pinch, slightly swoopy wide brim and dark aubergine brown grosgrain band. Hat no more than upper 38 percent of the icon. Glasses are substantial round dark rims with a tiny curved bridge. Expressive silhouette legible at 32 pixels.
+Art direct it with the simplicity and tactility of a masterfully art-directed miniature stop-motion puppet: softly sculpted, satin-matte and just slightly flocked like fine velour, with beautiful restrained diffuse warm studio light. A friendly, bright, intelligent presence with a little wit. Simple saturated fields of warm orange-apricot and chestnut, a little honey at the edges, deep espresso eyes. Character fills the square with about 6% even clear padding. One complete character, fully visible. No beard, no hair, no human nose, no ears, no limbs reaching out, no mouth interior, no extra objects, no maps, no bag, no bowtie, no clothes, no photorealistic face, no human likeness. No AI or company logos, no text, no badge, no scene, no white sticker stroke, no plinth, no cast shadow, no gradient background. True transparent cutout.
+
+</details>
+
+## Explorer portrait
+
+The Astra explorer retains the original archaeologist
+and his round brass glasses. A single reflected star in the right-hand lens
+represents Astra. This mark belongs to the project, not its survey plates.
+
+Source: [previous portrait](logo-v12.png). Generated with the built-in
+image tool on 12 December 2026, then exported at 512 × 512 with alpha.
+
+<details>
+<summary>Portrait revision prompt</summary>
+
+Use case: identity-preserve / logo-brand
+Image 1 is the actual previous app icon. Art direct a beautifully restrained new edition of this same original fictional field archaeologist. A single tight icon portrait floating on TRUE ALPHA TRANSPARENCY. Preserve his bearded three-quarter face, his distinctive sculptural warm cognac felt hat with a satin chestnut band, his round brass spectacles, searching expression, and the finely stepped silhouette. The essential change is in the glasses. Replace BOTH of those messy fire reflections with smoked, very dark umber optical glass with a subtle antiqued petrol cast, finely polished curved specular highlights. In the LARGE lens on the viewer's RIGHT ONLY, a single, clear, ivory-gold four-point north star reflected in the glass. Its four tapered points are slightly longer vertically. The star takes up half the lens diameter. It is the only bright point in the whole icon; it feels like he's just seen something extraordinary. The other lens has only an understated crescent reflection and a suggestion of his focused eye in shadow. No generic sparkles or other stars. NO detached magnifying glass.
+Preserve the vintage adventure game portrait feeling: hand-placed bold pixel clusters, expressive chiaroscuro, woodcut-like carved planes, gorgeous selective light on the brim, brow, nose, jaw and brass. Tasteful, earthy warm sienna, ochre, mahogany, near-black plum shadows, human skin tones, a glint of pale gold. Dial down the uniform orange of the old icon. Not airbrushed or glossy, not a cartoon vector logo. A mature, curious and intelligent face, not angry. A simple silhouette and intentional contrast at 32px. No outline sticker. Center him as a head only on square canvas, all edges of hat and beard fully inside with 6 percent clear margin. No clothing except a hint of collar. No text, lettering, badge, stars in the air, external glow, props, vignette, frame, background, or mockup. Do not depict a real individual or movie actor. One image only.
+
+</details>
+
+## Previous portrait (v12)
+
+The previous icon was a close pixel-touched portrait of an original fictional
 archaeologist on a transparent background. His cognac fedora preserves the
 earlier hat identity, while a rugged beard and gold-reflective glasses capture
 the focused instant before a discovery.
@@ -18,7 +73,7 @@ the focused instant before a discovery.
 5. Reference `logo-v12.png` from both `interface.logo` and
    `interface.composerIcon` in `.codex-plugin/plugin.json`.
 
-## Active gold-reflection explorer prompt
+## Previous gold-reflection explorer prompt
 
 Hat and pixel reference: `logo-v11.png`
 

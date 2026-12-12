@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "disclosure": "public",
+  "title": "Landscape study",
+  "question": "What could explain the change of slope?",
+  "observation": "Describe what is actually visible in these views.",
+  "alternative": "Name a competing reading and its visible prediction.",
+  "interpretation": "Explain which part is inferred and what remains uncertain.",
+  "nextTest": "Name one discriminating comparison.",
+  "accuracyNote": "Record source accuracy, control checks and why the contour interval is appropriate.",
+  "focus": [
+    120,
+    100
+  ],
+  "radiusM": 45,
+  "trace": [
+    [
+      104,
+      75
+    ],
+    [
+      95,
+      96
+    ],
+    [
+      146,
+      121
+    ]
+  ],
+  "section": [
+    [
+      95,
+      96
+    ],
+    [
+      165,
+      96
+    ]
+  ],
+  "sources": {
+    "photo": {
+      "role": "orthophoto",
+      "file": "ortho.png",
+      "sha256": "replace with SHA-256 of local bytes",
+      "provider": "Replace with provider",
+      "url": "https://example.org/photo",
+      "acquiredAt": "unknown",
+      "license": "Replace with terms permitting sharing and derivatives",
+      "credit": "Replace with exact attribution",
+      "derivativeUseAuthorized": false,
+      "publicUseAuthorized": false,
+      "crs": "EPSG:2180",
+      "bounds": [
+        400000,
+        500000,
+        400240,
+        500200
+      ],
+      "size": [
+        960,
+        800
+      ],
+      "pixelM": 0.25
+    },
+    "terrain": {
+      "role": "terrain",
+      "file": "elevation.f32",
+      "sha256": "replace with SHA-256 of local bytes",
+      "provider": "Replace with provider",
+      "url": "https://example.org/terrain",
+      "acquiredAt": "unknown",
+      "license": "Replace with terms permitting sharing and derivatives",
+      "credit": "Replace with exact attribution",
+      "derivativeUseAuthorized": false,
+      "publicUseAuthorized": false,
+      "crs": "EPSG:2180",
+      "bounds": [
+        400000,
+        500000,
+        400240,
+        500200
+      ],
+      "size": [
+        240,
+        200
+      ],
+      "pixelM": 1,
+      "verticalDatum": "Replace with vertical datum"
+    }
+  }
+}

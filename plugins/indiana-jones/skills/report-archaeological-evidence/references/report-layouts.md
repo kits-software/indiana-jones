@@ -39,6 +39,9 @@ summary first and the methods appendix last.
 
 ## Shared evidence plate
 
+For a registered aerial and terrain pair, use the [field plate workflow](field-plates.md).
+It exports a labelled analysis sheet and separate, text-free visual comparisons.
+
 Every imagery-backed candidate plate should contain:
 
 1. **Title and candidate ID** — stable ID, not a sensational site name.

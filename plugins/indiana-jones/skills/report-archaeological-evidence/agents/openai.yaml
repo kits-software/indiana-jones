@@ -1,4 +1,4 @@
 interface:
   display_name: "Explain the Evidence"
-  short_description: "Turn clues into a rigorous discovery report"
-  default_prompt: "Use $report-archaeological-evidence to report exact evidence-supported coordinates and rankings, create annotated satellite or aerial plates, label probability versus heuristic estimates honestly, and explain what would confirm or overturn each candidate."
+  short_description: "Compare aerial photos, terrain and archaeological evidence"
+  default_prompt: "Use $report-archaeological-evidence to explain what the evidence supports, make a matched aerial and terrain figure with a measured profile when available, and say what would overturn the reading."

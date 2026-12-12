@@ -1,6 +1,6 @@
 ---
 name: report-archaeological-evidence
-description: Explain what an archaeological investigation discovered, what is plausible, and what should happen next. Use when the user asks what a landscape feature, treasure/gold/sword/hoard candidate, local story, find, or historical pattern means; wants exact desk-research coordinates, ranked candidates, annotated satellite/aerial plates, probability or heuristic estimates, a source-backed history, a source-gap explanation, or the right institute or specialist. Produce rigorous reports without promoting a promising clue into a verified discovery or turning desk research into recovery authorization.
+description: Explain what an archaeological investigation discovered, what is plausible, and what should happen next. Use for landscape features, treasure/gold/sword/hoard candidates, local stories, finds, and historical patterns; exact desk-research coordinates and ranked candidates; annotated imagery, terrain comparisons and measured profiles; research papers, technical figures or X/Twitter draft figure sets; estimates, source-backed histories, source gaps, or specialist referrals. Keep a promising clue distinct from a verified discovery, and desk research distinct from permission to recover anything.
 ---
 
 # Report Archaeological Evidence
@@ -27,6 +27,17 @@ explanation and the uncertainty in the evidence.
 6. Use `scripts/create_spatial_handoff.py` for every discovery or candidate
    result that needs map context. It produces a Google Maps link plus KML,
    GeoJSON, and a precision manifest.
+7. For research papers, technical figures, or X/Twitter figure sets, read
+   [paper-plates.md](references/paper-plates.md). Keep social posts as unsent
+   drafts and reconstructed scenes separate from measured panels.
+8. For a terrain reveal or matched aerial and relief comparison, read
+   [field-plates.md](references/field-plates.md). Use
+   `scripts/render_field_plate.py` for registered public orthophotos and
+   height grids.
+9. For a bend or repeated cross-sections, read
+   [trace-comparisons.md](references/trace-comparisons.md). Use
+   `scripts/sample_trace.py` to check a three-point guide against the
+   registered terrain.
 
 Use the core `$indiana-jones` skill for acquisition, analysis, case ledgers,
 candidate generation, and evidence grading. This skill controls explanation,

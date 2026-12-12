@@ -1,56 +1,43 @@
 <p align="center">
-  <img
-    src="assets/indiana-jones-hero-transparent.png"
-    alt="A small explorer in a brown fedora carrying a map and field bag"
-    width="200"
-  />
+  <img src="plugins/indiana-jones/assets/astra-companion-white.png" width="116" alt="A little white explorer in a brown felt hat with a gold star in one lens">
 </p>
 
 <h1 align="center">Indiana Jones</h1>
 
 <p align="center">
-  <strong>Archaeological and historical research for Codex, starting with a place and a question.</strong>
-</p>
-
-<p align="center">
-  <a href="#install">
-    <img
-      src="https://img.shields.io/badge/Add_to_Codex-C77932?style=for-the-badge&logo=openai&logoColor=white"
-      alt="Add to Codex"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <a href="plugins/indiana-jones/README.md#runtime"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9 or newer" /></a>
-  <a href="plugins/indiana-jones/.codex-plugin/plugin.json"><img src="https://img.shields.io/badge/Codex_plugin-v0.1.0-10A37F?logo=openai&logoColor=white" alt="Codex plugin version 0.1.0" /></a>
-  <a href="CITATION.cff"><img src="https://img.shields.io/badge/citation-CITATION.cff-6F42C1?logo=github&logoColor=white" alt="Citation metadata" /></a>
-  <a href="SECURITY.md"><img src="https://img.shields.io/badge/responsible_research-security_policy-2E7D32?logo=github&logoColor=white" alt="Responsible research and security policy" /></a>
-  <a href="https://github.com/kits-software/indiana-jones/commits/main"><img src="https://img.shields.io/github/last-commit/kits-software/indiana-jones?logo=github" alt="Last commit" /></a>
+  Archaeological research for Codex. Compare the written record with the shape of the land.
 </p>
 
 <p align="center">
   <a href="#install">Install</a> ·
-  <a href="#example-questions">Examples</a> ·
-  <a href="#method">Method</a> ·
-  <a href="#research-foundations">Research</a> ·
+  <a href="https://github.com/kliymkoffsky/archeo/blob/main/entries/001-castrum-ryn/paper/ryn-reszelski.pdf">Read the paper</a> ·
+  <a href="#example-questions">Try a question</a> ·
+  <a href="#research-foundations">Research papers</a> ·
   <a href="#citation">Cite</a>
 </p>
 
----
+## Where did Ryn Castle stand?
 
-Indiana Jones is a Codex plugin for investigating the archaeology and history
-of a place. Ask where a lost building may have stood, how a settlement changed,
-why a mark appears in a field, what an object can tell us, or how people lived
-at a particular time.
+[A charter from 1351](https://github.com/kliymkoffsky/archeo/tree/main/entries/001-castrum-ryn/paper#sources-and-interpretation) names the castle but gives no plan of its walls.
+East of Ryn Reszelski in northern Poland, a hollow follows part of a field
+edge. Could the bend in the terrain belong to an enclosure?
 
-The plugin selects the relevant methods behind the scenes. It searches public
-or authorized evidence, records where each claim came from, compares
-archaeological interpretations with natural and modern explanations, and
-reports what is documented, plausible, disputed, or still untested.
+<p align="center">
+  <a href="https://github.com/kliymkoffsky/archeo/blob/main/entries/001-castrum-ryn/paper/01-location.png"><img src="https://raw.githubusercontent.com/kliymkoffsky/archeo/839b934ba0fdd667c233fdfd06830ecee0eaad44/entries/001-castrum-ryn/paper/01-location.png" width="32%" alt="I. Village and the 200 m survey square east of Ryn Reszelski"></a>
+  <a href="https://github.com/kliymkoffsky/archeo/blob/main/entries/001-castrum-ryn/paper/02-terrain.png"><img src="https://raw.githubusercontent.com/kliymkoffsky/archeo/839b934ba0fdd667c233fdfd06830ecee0eaad44/entries/001-castrum-ryn/paper/02-terrain.png" width="32%" alt="II. Oblique relief model showing the bend and 24 m of low points"></a>
+  <a href="https://github.com/kliymkoffsky/archeo/blob/main/entries/001-castrum-ryn/paper/03-sections.png"><img src="https://raw.githubusercontent.com/kliymkoffsky/archeo/839b934ba0fdd667c233fdfd06830ecee0eaad44/entries/001-castrum-ryn/paper/03-sections.png" width="32%" alt="III. Section A to A prime, with a 47 cm dip below the lower endpoint"></a>
+</p>
 
-**You do not need to name a map, archive, sensor, model, or specialist tool.**
-Describe the place and the problem.
+For 24 m along one arm, the ground dips at least 20 cm below both sides
+of every measured section. The other arm slopes away. A field drain could
+explain the hollow. **The castle’s location remains unknown.**
+
+[Read the two-page survey note](https://github.com/kliymkoffsky/archeo/blob/main/entries/001-castrum-ryn/paper/ryn-reszelski.pdf) ·
+[Check the measurements and sources](https://github.com/kliymkoffsky/archeo/tree/main/entries/001-castrum-ryn/paper) ·
+[Explore the Archeo fieldbook](https://github.com/kliymkoffsky/archeo/tree/c9dd919f1a4f7041f4aa8ee6739337a2856b3b72/entries/001-castrum-ryn/fieldbook)
+
+Astra drives the research in this Codex example. Poland’s national elevation
+survey supplies the terrain.
 
 ## Install
 
@@ -80,21 +67,18 @@ codex plugin add indiana-jones@indiana-jones-lab
 
 ## Example questions
 
-| Investigate a place | Reconstruct life |
-| --- | --- |
-| “An old castle is said to have stood somewhere in this valley. Where could it plausibly have been, and what evidence would distinguish the possibilities?” | “How did people build, farm, work, and travel around this village between 1200 and 1500?” |
+Start with a place, a photograph or a record. You do not need to choose a
+sensor or an archive first.
 
-| Explain a trace | Reconstruct a scene |
-| --- | --- |
-| “This circular mark appears in a field. What archaeological, geological, agricultural, or modern processes could explain it?” | “What could this harbour and the people working on its quays have looked like around 120 CE? Mark what is documented, inferred, comparative, or illustrative.” |
+> Does the hollow turn the corner? Compare both arms against the elevation
+> grid and tell me what would change your interpretation.
 
-| Trace finds | Investigate a reported hoard |
-| --- | --- |
-| “Which swords have been documented near this town, where are they now, and how reliable are their find records?” | “A local story says gold objects were once found in this county. Which records support it, what is missing, and what could be checked next without disturbing the site?” |
+> Which older field boundaries appear on the estate map? Show me how
+> registration error affects the match with the aerial photograph.
 
-Other useful starting points include a photograph, an object, a building, an
-old route, a town plan, a place-name, a museum record, or a disputed local
-story.
+> Prepare a short survey paper with a plan and a measured section. Then
+> make three standalone figures with captions and alt text. Keep any
+> historical reconstruction separate.
 
 ### What a useful answer should contain
 
@@ -190,10 +174,17 @@ proof-of-concept reports.
 
 ## Research foundations
 
-The method is grounded in published archaeological remote-sensing research,
-landscape interpretation, professional standards, and cultural-heritage
-visualization principles. The following are selected foundations, not anonymous
-web links.
+### Papers behind the figures
+
+These studies informed how we present evidence. They are not evidence
+for the location of Ryn Castle.
+
+| Paper | What to look for |
+| --- | --- |
+| [Escacena, Bermúdez Cordero & Gómez Peña (2026), Caura](https://doi.org/10.3989/tp.2026.1113) | [Figure 3](https://tp.revistas.csic.es/index.php/tp/article/download/1113/1387#page=5): a small locator beside a plan of the investigations. |
+| [Brocard et al. (2024), the isthmus of Tyre](https://doi.org/10.1016/j.quascirev.2023.108463) | [Figures 2 and 8](https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/AdG/TyreCauseway-Brocard2024.pdf#page=7): relate a detailed section to the wider landform. |
+| [Marriner, Morhange & Carayon (2008), Ancient Tyre and its harbours](https://doi.org/10.1016/j.jas.2007.09.003) | [Figures 14–15](https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Levant/Tyr/Tyr-Marriner2008.pdf#page=18): locate the cores, then compare measurements at the same depth. |
+| [Mederos Martín et al. (2025), Valencina de la Concepción](https://doi.org/10.30827/CPAG.v35i0.34985) | [Survey plans and sections](https://revistaseug.ugr.es/index.php/cpag/article/download/34985/30492): follow the same cut identifiers from plan to detail. |
 
 ### Scholarly works
 
@@ -257,6 +248,7 @@ GitHub exposes the same authorship through **Cite this repository**, backed by
 
 | Path | Purpose |
 | --- | --- |
+| [Ryn Reszelski](https://github.com/kliymkoffsky/archeo/tree/main/entries/001-castrum-ryn/paper) | Survey paper, three figures, source notes and a reproducible terrain test |
 | [`plugins/indiana-jones`](plugins/indiana-jones) | Installable Codex plugin and technical documentation |
 | [`plugins/indiana-jones/skills`](plugins/indiana-jones/skills) | Discovery, planning, research, reporting, and reconstruction workflows |
 | [`plugins/indiana-jones/rfcs`](plugins/indiana-jones/rfcs) | Research and architecture decisions |

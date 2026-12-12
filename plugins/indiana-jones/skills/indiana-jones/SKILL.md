@@ -91,7 +91,7 @@ Investigate archaeological proxies without turning an image anomaly into a disco
    authentication and mutation gates, visual comparisons, measurements,
    native-analysis and catalog/imported-data boundaries, evidence records, and
    attribution.
-11. **Report, explanation, annotated plate, or referral**: also use the companion
+11. **Report, survey paper, figure set, annotated plate, or referral**: use the companion
    `$report-archaeological-evidence` skill. Keep acquisition and candidate
    authority here; keep presentation, teaching voice, and contact routing in
    that reporting layer.

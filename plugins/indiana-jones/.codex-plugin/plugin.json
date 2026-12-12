@@ -1,6 +1,6 @@
 {
   "name": "indiana-jones",
-  "version": "0.1.0+codex.20260724143119",
+  "version": "0.1.0+codex.2026121201",
   "description": "Discover and illustrate what may be hidden, forgotten, or misunderstood through evidence-led archaeological research.",
   "author": {
     "name": "Pawe\u0142 Klimkowski"
@@ -37,7 +37,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Indiana Jones",
-    "shortDescription": "Discover what a landscape may be hiding.",
+    "shortDescription": "Compare historical sources, maps and terrain.",
     "longDescription": "Start with a place, photograph, local story, or question about how people once lived or looked. Indiana Jones reconstructs the landscape through time, searches public or authorized evidence, finds overlooked connections and candidate locations, tests alternatives, and can turn stable research into an attractive historical illustration whose sources, inferences, prompt, and uncertainties remain visible. It keeps investigating when one source is unavailable, while protecting sensitive sites and separating generated interpretation, promising clues, and verified discoveries. No specialist tool names are required: describe the mystery, and the plugin chooses the research path.",
     "developerName": "Pawe\u0142 Klimkowski",
     "category": "Research & Education",
@@ -59,6 +59,7 @@
       "Image Generation",
       "Google Earth Browser Research",
       "Map Rendering",
+      "Archaeological Field Plates",
       "Read"
     ],
     "websiteURL": "https://github.com/kits-software/indiana-jones",
@@ -67,8 +68,8 @@
       "What happened here over time, which swords or gold objects are documented nearby, and what could the evidence support prospectively?",
       "Show how this person, object, building, or city could have looked at a specific time, and label what is known, inferred, or illustrative."
     ],
-    "brandColor": "#8A5A2B",
-    "composerIcon": "./assets/logo-v12.png",
-    "logo": "./assets/logo-v12.png"
+    "brandColor": "#633C29",
+    "composerIcon": "./assets/astra-companion-white.png",
+    "logo": "./assets/astra-companion-white.png"
   }
 }

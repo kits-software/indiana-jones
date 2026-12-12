@@ -51,6 +51,7 @@ class SpatialHandoffTests(unittest.TestCase):
             geojson = json.loads((directory / "map-handoff.geojson").read_text())
             kml = (directory / "map-handoff.kml").read_text()
             self.assertEqual("exact-point", manifest["precisionClass"])
+            self.assertEqual("public", manifest["features"][0]["sensitivity"])
             self.assertTrue(manifest["containsPreciseCoordinates"])
             self.assertIn("google.com/maps/search", manifest["googleMapsLink"])
             self.assertEqual(
@@ -239,7 +240,7 @@ class SpatialHandoffTests(unittest.TestCase):
                                 "properties": {
                                     "name": "Orthophoto frame footprint",
                                     "featureRole": "image-footprint",
-                                    "sensitivity": "public",
+                                    "spatialRestriction": "public",
                                     "imageUrl": "https://example.test/frame/01",
                                     "imageSourceId": "src-gugik-2025",
                                 },
@@ -273,9 +274,8 @@ class SpatialHandoffTests(unittest.TestCase):
             )
             self.assertEqual(0, completed.returncode, completed.stdout)
             output = directory / "handoff"
-            manifest = json.loads(
-                (output / "map-handoff.manifest.json").read_text()
-            )
+            manifest_path = output / "map-handoff.manifest.json"
+            manifest = json.loads(manifest_path.read_text())
             geojson = json.loads((output / "map-handoff.geojson").read_text())
             kml = (output / "map-handoff.kml").read_text()
             self.assertEqual("exact-feature-collection", manifest["precisionClass"])
@@ -301,6 +301,18 @@ class SpatialHandoffTests(unittest.TestCase):
                 "Polygon",
                 manifest["features"][3]["geometry"]["type"],
             )
+            self.assertEqual("public", manifest["features"][3]["spatialRestriction"])
+            validated = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPT_DIR / "validate_public_report.py"),
+                    str(manifest_path),
+                ],
+                check=False,
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(0, validated.returncode, validated.stdout)
             self.assertIn("source-orthophoto-plate.png", kml)
             self.assertIn("https://example.test/frame/01", kml)
             self.assertIn("Candidate A", kml)

@@ -123,6 +123,19 @@ explicitly licensed source products.
 - [Whitley Castle terrain POC](skills/indiana-jones/references/poc-whitley-castle.md)
 - [Whitley Castle Sentinel-2 optical POC](skills/indiana-jones/references/poc-whitley-castle-optical.md)
 
+## Survey papers and field plates
+
+The [Ryn Reszelski study](https://github.com/kliymkoffsky/archeo/tree/main/entries/001-castrum-ryn/paper) connects a medieval
+record to a testable terrain question. See the [survey note](https://github.com/kliymkoffsky/archeo/blob/main/entries/001-castrum-ryn/paper/ryn-reszelski.pdf)
+and [reproduce the comparison](https://github.com/kliymkoffsky/archeo/tree/main/entries/001-castrum-ryn/paper#reproduce-the-comparison).
+
+- [Field plates](skills/report-archaeological-evidence/references/field-plates.md):
+  check a registered photo and terrain grid, then export matched views.
+- [Trace comparisons](skills/report-archaeological-evidence/references/trace-comparisons.md):
+  test both arms of a bend and inspect the SVG, samples and input hashes.
+- [Paper and figure guide](skills/report-archaeological-evidence/references/paper-plates.md):
+  prepare the typeset note, three standalone plates and an unsent post.
+
 ## POC status
 
 The known-site Whitley Castle terrain POC passes its top-20/160 m development
