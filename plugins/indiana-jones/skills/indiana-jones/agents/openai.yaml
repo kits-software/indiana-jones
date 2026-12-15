@@ -1,4 +1,4 @@
 interface:
   display_name: "Indiana Jones"
-  short_description: "Discover what a landscape may be hiding"
-  default_prompt: "Use $indiana-jones to investigate what may be hidden or forgotten here, including treasure, gold, sword, or hoard hypotheses when relevant; return exact evidence-supported candidates, coordinates, rankings, annotated imagery, and an honest estimate."
+  short_description: "Trace historical texts and explore landscapes"
+  default_prompt: "Use $indiana-jones to investigate a historical question, show the original evidence and test the strongest competing explanation."

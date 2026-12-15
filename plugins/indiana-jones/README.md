@@ -4,7 +4,18 @@ This directory contains the installable Codex plugin. For the human-facing
 story, example questions, research foundations, installation guide, and project
 principles, start with the [repository README](../../README.md).
 
-Indiana Jones is authored and published by **Paweł Klimkowski**.
+## Research collections
+
+[Lost Poems](https://github.com/kliymkoffsky/lost-poems) collects readings,
+source comparisons and repeatable text searches.
+[Archeo](https://github.com/kliymkoffsky/archeo) holds terrain studies,
+measurements and interactive fieldbooks. The
+[research guide](skills/research-historical-texts/references/research-guide.md)
+connects the questions, results and unresolved tests across both collections.
+
+For a poem, inscription or letter, start with the actual words and the
+witness that carries them. The text workflow can stand alone. For a place,
+start with the evidence that could identify or rule out a location.
 
 The public experience is discovery-led. A user describes a place and a mystery:
 an undocumented castle, an earlier settlement, an unusual field mark, the way
@@ -26,6 +37,8 @@ recovery.
 
 Under the hood, the worldwide, provider-neutral package combines:
 
+- a historical text skill for manuscript and inscription searches, disputed
+  translations, verse boundaries, corpus comparisons and priority checks;
 - a multidisciplinary search-planning skill that turns a place, city, event,
   route, culture, or landscape story into resolved AOIs, historical time
   slices, an adaptive grid, competing hypotheses, and an evidence-gated task
@@ -93,6 +106,8 @@ explicitly licensed source products.
 ## Start here
 
 - [Skill workflow](skills/indiana-jones/SKILL.md)
+- [Historical texts and lost poems](skills/research-historical-texts/SKILL.md)
+- [Testing a reading or an acrostic](skills/research-historical-texts/references/textual-tests.md)
 - [Autonomous-research RFC](rfcs/0001-autonomous-archaeological-research.md)
 - [Place and area search planning](skills/plan-archaeological-search/SKILL.md)
 - [Multidisciplinary planning](skills/plan-archaeological-search/references/multidisciplinary-planning.md)
@@ -167,6 +182,9 @@ python3 -m unittest discover \
   -v
 python3 -m unittest discover \
   -s skills/illustrate-historical-reconstruction/scripts/tests \
+  -v
+python3 -m unittest discover \
+  -s skills/research-historical-texts/scripts/tests \
   -v
 ```
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Historical Texts"
+  short_description: "Trace lost poems and test disputed readings"
+  default_prompt: "Use $research-historical-texts to find a passage that changes a historical story, show the original words, and check who has already read it that way."
