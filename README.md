@@ -5,11 +5,12 @@
 <h1 align="center">Indiana Jones</h1>
 
 <p align="center">
-  Archaeological research for Codex. Compare the written record with the shape of the land.
+  Historical research for Codex. Read a line of verse, trace a vanished town or test a clue in the landscape.
 </p>
 
 <p align="center">
   <a href="#install">Install</a> ·
+  <a href="#research-collections">Research collections</a> ·
   <a href="https://github.com/kliymkoffsky/archeo/blob/main/entries/001-castrum-ryn/paper/ryn-reszelski.pdf">Read the paper</a> ·
   <a href="#example-questions">Try a question</a> ·
   <a href="#research-foundations">Research papers</a> ·
@@ -39,6 +40,21 @@ explain the hollow. **The castle’s location remains unknown.**
 Astra drives the research in this Codex example. Poland’s national elevation
 survey supplies the terrain.
 
+## Research collections
+
+Indiana Jones is where we develop the methods. Two public notebooks show
+what happened when we tried them. Each study gives you a way to check
+the result yourself.
+
+| Collection | Try a question | What we learned |
+| --- | --- | --- |
+| [Lost Poems](https://github.com/kliymkoffsky/lost-poems) | [Can you find Urbica’s name three times?](https://github.com/kliymkoffsky/lost-poems/tree/main/readings/003-urbica) | Seven verse initials address a woman whose epitaph survives in copies. A change of typesetting makes the pattern harder to see. |
+| [Archeo](https://github.com/kliymkoffsky/archeo) | [Can we find a stronghold before we read the map?](https://github.com/kliymkoffsky/archeo/tree/main/studies/castle-search) | Of 24 terrain choices fixed before the names were revealed, one matched a recorded stronghold. Its historical identity remains open. |
+
+[Read the research guide](plugins/indiana-jones/skills/research-historical-texts/references/research-guide.md)
+for further examples, including a test of what the Egyptian word for
+“seed” can tell us about the earliest widely accepted mention of Israel.
+
 ## Install
 
 Register this repository as a Codex plugin marketplace, then install the
@@ -67,8 +83,11 @@ codex plugin add indiana-jones@indiana-jones-lab
 
 ## Example questions
 
-Start with a place, a photograph or a record. You do not need to choose a
+Start with a place, a photograph, a passage or a record. You do not need to choose a
 sensor or an archive first.
+
+> Find a disputed line that changes the story. Show me the page, translate
+> the words and check whether anyone has already made the argument.
 
 > Does the hollow turn the corner? Compare both arms against the elevation
 > grid and tell me what would change your interpretation.
@@ -82,7 +101,7 @@ sensor or an archive first.
 
 ### What a useful answer should contain
 
-- the place, period, and research question as understood;
+- the place or text, period, and research question as understood;
 - direct observations and attributed documentary evidence;
 - the strongest interpretation and serious alternatives;
 - uncertainty, source limitations, and sensitive-location handling;
@@ -93,9 +112,9 @@ sensor or an archive first.
 
 | Historical research | Landscape analysis | Reporting and reconstruction |
 | --- | --- | --- |
-| Place-names, maps, archives, publications, museum catalogues, objects, finds, custody, trade, and local accounts | Terrain, aerial photography, multi-date optical imagery, LiDAR/DEM products, urban form, routes, water, geology, land use, and disturbance | Evidence registers, competing hypotheses, candidate atlases, annotated plates, public-safe reports, historical narratives, and uncertainty-labelled illustrations |
+| Poems, manuscripts, inscriptions, translations, place-names, maps, archives, publications, museum catalogues, objects, finds, custody, trade, and local accounts | Terrain, aerial photography, multi-date optical imagery, LiDAR/DEM products, urban form, routes, water, geology, land use, and disturbance | Evidence registers, competing hypotheses, candidate atlases, annotated plates, public-safe reports, historical narratives, and uncertainty-labelled illustrations |
 
-The complete implementation includes six Codex skills, reproducible Python
+The complete implementation includes seven Codex skills, reproducible Python
 utilities, an optional Node/MapLibre renderer, evidence and task graphs,
 provenance records, and disclosure controls. See the
 [technical plugin README](plugins/indiana-jones/README.md) for the architecture,
@@ -105,20 +124,21 @@ runtime requirements, tests, and proof-of-concept notes.
 
 ```mermaid
 flowchart LR
-  A["Place + question"] --> B["Historical and landscape sources"]
+  A["Place or text + question"] --> B["Documents, objects and landscape sources"]
   B --> C["Competing explanations"]
   C --> D["Evidence, provenance, and controls"]
-  D --> E["Report, candidate atlas, or reconstruction"]
+  D --> E["Reading, report, candidate atlas, or reconstruction"]
 ```
 
 An investigation follows five rules:
 
-1. **Resolve the question before searching.** Identify the place, time range,
+1. **Resolve the question before searching.** Identify the text or place, time range,
    ambiguity, and decision the research should support.
 2. **Search across disciplines.** Combine records, maps, imagery, terrain,
    material evidence, environmental context, and community knowledge when
    they are relevant and available.
-3. **Make explanations compete.** Test archaeological interpretations against
+3. **Make explanations compete.** Test readings against other copies,
+   grammar and earlier editions. Test archaeological interpretations against
    geology, agriculture, drainage, infrastructure, image artefacts, and later
    disturbance.
 4. **Keep the evidence chain visible.** Separate source observations, derived

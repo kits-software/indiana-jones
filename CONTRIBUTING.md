@@ -81,6 +81,9 @@ python3 -m unittest discover \
 python3 -m unittest discover \
   -s plugins/indiana-jones/skills/illustrate-historical-reconstruction/scripts/tests \
   -v
+python3 -m unittest discover \
+  -s plugins/indiana-jones/skills/research-historical-texts/scripts/tests \
+  -v
 ```
 
 The optional renderer has its own test suite:

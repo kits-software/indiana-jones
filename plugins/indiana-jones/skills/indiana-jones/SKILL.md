@@ -1,11 +1,18 @@
 ---
 name: indiana-jones
-description: Discover and test what may be hidden, forgotten, or misunderstood in an archaeological landscape. Use when the user asks what once stood somewhere; whether a castle, settlement, route, workshop, field system, sword, gold object, hoard, treasure-related context, or other trace may survive; how people lived or built; why a landscape feature looks unusual; or where evidence is most likely. Choose maps, archives, public records, imagery, terrain, and consent-gated private sources; produce exact desk-research candidates, coordinates, rankings, annotated imagery, and honest estimates when evidence supports them; do not enable trespass, destructive recovery/removal, private-data misuse, or harm to genuinely protected sites.
+description: Discover and test what may be hidden, forgotten, or misunderstood in an archaeological landscape or historical text. Use for lost poems, inscriptions, manuscript fragments and disputed readings, or when the user asks what once stood somewhere; whether a castle, settlement, route, workshop, field system, sword, gold object, hoard, treasure-related context, or other trace may survive; how people lived or built; why a landscape feature looks unusual; or where evidence is most likely. Choose maps, archives, public records, imagery, terrain, and consent-gated private sources; produce exact desk-research candidates, coordinates, rankings, annotated imagery, and honest estimates when evidence supports them; do not enable trespass, destructive recovery/removal, private-data misuse, or harm to genuinely protected sites.
 ---
 
 # Indiana Jones
 
 Investigate archaeological proxies without turning an image anomaly into a discovery claim. Keep observations, deterministic transformations, interpretations, and independent corroboration distinct from intake through handoff.
+
+For a question about words, a manuscript, an inscription or a disputed
+translation, start with [$research-historical-texts](../research-historical-texts/SKILL.md).
+That skill handles the complete textual inquiry, including its source note.
+Use the spatial workflow below for the parts that actually ask about places,
+terrain or locations. For worked examples see the
+[research guide and public collections](../research-historical-texts/references/research-guide.md).
 
 ## Discovery mandate
 
@@ -44,7 +51,7 @@ Investigate archaeological proxies without turning an image anomaly into a disco
   real protected/confidential status, not the treasure topic.
 - Use the companion `$report-archaeological-evidence` skill for formal reports,
   candidate atlases, annotated source imagery, source-gap explanations, and
-  institution or heritage-authority referrals. Every user-facing discovery or
+  institution or heritage-authority referrals. Every user-facing spatial discovery or
   candidate result must use its spatial-handoff contract: exact point and/or
   AOI when known, explicit precision and feature-role labels, source/derived
   imagery, image locations or footprints, and KML or GeoJSON when requested.
@@ -360,7 +367,12 @@ the scheduler score as probability.
 
 ## Completion gate
 
-Do not call an investigation complete until:
+For a text-only inquiry, finish when the decisive passage, source locator,
+rival reading, prior scholarship and limits of the result are visible.
+If the witness cannot be inspected, identify the edition used and the gap.
+For a mixed case, also apply the following checks to the site or object.
+
+Do not call a spatial or finds investigation complete until:
 
 - the case question, scope, source access, and disclosure class are explicit;
 - place-led work has a resolved AOI, time-aware hypothesis graph, control cells,
@@ -379,7 +391,7 @@ Do not call an investigation complete until:
   access time, exact deep link when coordinates are known, and measurement
   caveats;
 - genuinely protected/confidential coordinates are redacted from public output;
-- every user-facing result includes exact points, AOIs, image locations or
+- every user-facing spatial result includes exact points, AOIs, image locations or
   footprints, a clickable Google Maps link for every point, and evidence
   imagery under the evidence-preserving spatial-handoff contract unless a
   named restriction requires omission;

@@ -1,7 +1,7 @@
 {
   "name": "indiana-jones",
-  "version": "0.1.0+codex.2026121201",
-  "description": "Discover and illustrate what may be hidden, forgotten, or misunderstood through evidence-led archaeological research.",
+  "version": "0.1.0+codex.2026121501",
+  "description": "Investigate archaeological landscapes and historical texts. Test a reading against an inscription, manuscript, map or survey.",
   "author": {
     "name": "Pawe\u0142 Klimkowski"
   },
@@ -32,18 +32,24 @@
     "historical illustration",
     "evidence-based reconstruction",
     "archaeological visualization",
-    "google earth"
+    "google earth",
+    "historical texts",
+    "lost poems",
+    "manuscripts",
+    "epigraphy",
+    "disputed translations"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Indiana Jones",
-    "shortDescription": "Compare historical sources, maps and terrain.",
-    "longDescription": "Start with a place, photograph, local story, or question about how people once lived or looked. Indiana Jones reconstructs the landscape through time, searches public or authorized evidence, finds overlooked connections and candidate locations, tests alternatives, and can turn stable research into an attractive historical illustration whose sources, inferences, prompt, and uncertainties remain visible. It keeps investigating when one source is unavailable, while protecting sensitive sites and separating generated interpretation, promising clues, and verified discoveries. No specialist tool names are required: describe the mystery, and the plugin chooses the research path.",
+    "shortDescription": "Read old texts and investigate landscapes.",
+    "longDescription": "Start with a poem, photograph, place or historical question. Indiana Jones traces words to manuscripts and inscriptions, compares rival translations and checks earlier scholarship. It also compares archives, historical maps and terrain to investigate past landscapes. Inspect the sources, see what changed the interpretation and follow the next test. The plugin can prepare illustrated fieldbooks and source-linked reconstructions.",
     "developerName": "Pawe\u0142 Klimkowski",
     "category": "Research & Education",
     "capabilities": [
       "Research",
       "Place-Led Discovery",
+      "Historical Text Research",
       "Historical Reconstruction",
       "Candidate Discovery",
       "Image Analysis",
@@ -65,7 +71,7 @@
     "websiteURL": "https://github.com/kits-software/indiana-jones",
     "defaultPrompt": [
       "Could an older castle or settlement be hidden around this place?",
-      "What happened here over time, which swords or gold objects are documented nearby, and what could the evidence support prospectively?",
+      "Find a forgotten poem or disputed inscription. Show the original, explain what the reading changes and check who noticed it first.",
       "Show how this person, object, building, or city could have looked at a specific time, and label what is known, inferred, or illustrative."
     ],
     "brandColor": "#633C29",
